@@ -1,0 +1,108 @@
+.authMain {
+  width: 100%;
+  max-width: 460px;
+  margin: clamp(1.25rem, 4vw, 2.5rem) auto;
+  padding: 0 1rem;
+}
+
+.authCard {
+  padding: clamp(1.1rem, 3.5vw, 1.75rem);
+  overflow: hidden;
+}
+
+.authTabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin-bottom: 1.15rem;
+}
+
+.authTabBtn {
+  padding: 0.55rem 0.5rem;
+  font-size: clamp(0.82rem, 2.6vw, 0.94rem);
+  white-space: nowrap;
+  min-width: 0;
+  width: 100%;
+}
+
+.demoBox {
+  margin-top: 0.85rem;
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  background: var(--color-surface-alt);
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-md);
+}
+
+.demoList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.demoBtn {
+  width: 100%;
+  min-width: 0;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.5rem;
+  padding: 0.38rem 0.55rem;
+  font-size: 0.76rem;
+  background: var(--color-surface);
+  text-align: left;
+}
+
+.demoEmail {
+  font-size: 0.73rem;
+  word-break: break-all;
+}
+
+.otpRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.otpInput {
+  flex: 1 1 160px;
+  min-width: 0;
+}
+
+.socialRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.socialProviderBtn {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.62rem 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid #dadce0;
+  background: #ffffff;
+  color: #3c4043;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.socialProviderBtn:hover {
+  background: #f8f9fa;
+  border-color: #c6c9cc;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.facebookBtn {
+  border-color: #d4dce8;
+  color: #1877f2;
+}
+
+.facebookBtn:hover {
+  background: #f3f7fe;
+  border-color: #b7cae6;
+}

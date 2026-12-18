@@ -1,0 +1,55 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  margin-top: var(--space-5);
+}
+
+@media (min-width: 860px) {
+  .layout {
+    grid-template-columns: 1fr 1.05fr;
+  }
+}
+
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.swatchBtn {
+  padding: 0.4rem 0.85rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.swatchActive {
+  border-color: var(--color-primary);
+  background: var(--color-accent-soft);
+  font-weight: 700;
+}
+
+.specTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin: var(--space-4) 0;
+  font-size: 0.9rem;
+}
+
+.specTable th, .specTable td {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+}
+
+.specTable th {
+  color: var(--color-text-muted);
+  width: 42%;
+  font-weight: 500;
+}

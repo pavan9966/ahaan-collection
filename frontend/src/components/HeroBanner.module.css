@@ -1,0 +1,213 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: 480px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 220px auto;
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-top: var(--space-4);
+  border: 1px solid rgba(184, 134, 11, 0.38);
+  box-shadow: var(--shadow-lg);
+  background: linear-gradient(
+    135deg,
+    var(--hero-theme-dark, #2b0b12) 0%,
+    var(--hero-theme-base, #5e1322) 55%,
+    var(--hero-theme-light, #7a1c2e) 100%
+  );
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  padding: var(--space-5) var(--space-4) 3.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  order: 2;
+  min-width: 0;
+}
+
+.heroMedia {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  order: 1;
+}
+
+.heroImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.heroImageOnly {
+  height: 280px;
+  min-height: 280px;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 1fr;
+  background: transparent;
+}
+
+.heroMediaFull {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-width: 100%;
+  min-height: 100%;
+  overflow: hidden;
+  grid-column: 1 / -1;
+  grid-row: 1 / -1;
+}
+
+.heroImgFull {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 100%;
+  min-height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (min-width: 768px) {
+  .heroImageOnly {
+    height: 460px;
+    min-height: 460px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.heroMediaFade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 65%,
+    rgba(var(--hero-theme-rgb, 94, 19, 34), 0.88) 100%
+  );
+  pointer-events: none;
+}
+
+.heroKicker {
+  display: inline-block;
+  align-self: flex-start;
+  background: rgba(184, 134, 11, 0.26);
+  border: 1px solid rgba(243, 230, 200, 0.65);
+  color: #f9eed2;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.75rem;
+  border-radius: var(--radius-pill);
+  margin-bottom: var(--space-3);
+}
+
+.heroTitle {
+  font-size: clamp(1.75rem, 3.6vw, 3.1rem);
+  color: #ffffff;
+  margin: 0 0 var(--space-3);
+  line-height: 1.12;
+}
+
+.heroSub {
+  margin: 0 0 var(--space-5);
+  color: #f3ece4;
+  font-size: clamp(0.92rem, 1.25vw, 1.04rem);
+  max-width: 520px;
+}
+
+.heroActions {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.heroControls {
+  position: absolute;
+  right: var(--space-4);
+  bottom: var(--space-4);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.heroDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid #ffffff;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.heroDotActive {
+  background: #ffffff;
+  transform: scale(1.15);
+}
+
+.heroArrow {
+  background: rgba(24, 15, 17, 0.62);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    grid-template-columns: 1.15fr 0.85fr;
+    grid-template-rows: 1fr;
+    height: 460px;
+  }
+  .hero.heroImageOnly {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 1fr;
+    height: 460px;
+    min-height: 460px;
+  }
+  .heroContent {
+    order: 1;
+    padding: var(--space-8) var(--space-6);
+    overflow: hidden;
+  }
+  .heroMedia {
+    order: 2;
+    height: 460px;
+  }
+  .heroMediaFade {
+    background: linear-gradient(
+      90deg,
+      rgba(var(--hero-theme-rgb, 113, 25, 42), 0.98) 0%,
+      rgba(var(--hero-theme-rgb, 113, 25, 42), 0.55) 22%,
+      transparent 55%
+    );
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    height: 520px;
+  }
+  .hero.heroImageOnly {
+    height: 520px;
+    min-height: 520px;
+  }
+  .heroMedia {
+    height: 520px;
+  }
+}

@@ -1,0 +1,2 @@
+ALTER TABLE order_items
+    ADD COLUMN bogo_free BOOLEAN NOT NULL DEFAULT FALSE;

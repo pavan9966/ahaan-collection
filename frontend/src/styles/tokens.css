@@ -1,0 +1,41 @@
+:root {
+  /* Heritage Silk & Editorial Palette (WCAG 2.1 AA checked) */
+  --color-bg: #fcfaf7;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f5efe6;
+  --color-primary: #7a1c2e;       /* Deep Kanjeevaram Maroon */
+  --color-primary-hover: #5e1322;
+  --color-accent: #b8860b;        /* Antique Zari Gold */
+  --color-accent-soft: #f3e6c8;
+  --color-text: #1f1a17;          /* High contrast charcoal */
+  --color-text-muted: #5c534d;
+  --color-border: #e4dbd0;
+  --color-success: #1b6b3a;
+  --color-warning: #9a5b00;
+  --color-danger: #b42318;
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4rem;
+
+  /* Radii & Shadows */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-pill: 9999px;
+  --shadow-sm: 0 2px 8px rgba(31, 26, 23, 0.06);
+  --shadow-md: 0 8px 24px rgba(31, 26, 23, 0.1);
+  --shadow-lg: 0 16px 40px rgba(31, 26, 23, 0.16);
+
+  --container-max: 1320px;
+}

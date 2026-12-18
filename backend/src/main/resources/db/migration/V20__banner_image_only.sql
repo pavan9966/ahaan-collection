@@ -1,0 +1,2 @@
+ALTER TABLE banner_pages
+    ADD COLUMN image_only BOOLEAN NOT NULL DEFAULT FALSE;
